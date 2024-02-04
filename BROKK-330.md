@@ -841,8 +841,6 @@ mso-bidi-font-family:"Times New Roman";color:black;mso-fareast-language:RU'><o:p
 2;background:white'><b><span style='font-size:14.0pt;font-family:"Times New Roman",serif;
 mso-fareast-font-family:"Times New Roman";color:black;mso-fareast-language:
 RU'>Технические характеристики Brokk 330:<o:p></o:p></span></b></p>
-
-
 Высота               1650 мм                       Ширина               1500 мм                       Длина (без     навесного оборудования)               3920 мм                       Вес (зависит от     установленного навесного оборудования)               4400 кг                       Мощность               30 кВт                       Рекомендуемый /     максимальный вес оборудования               550 кг                       Дорожный просвет               200 мм                       Удельное давление     на грунт (без навесного оборудования, отвал)               0,055 N/мм2                       Скорость вращения               14 с / 3600                       Максимальная     скорость движения               1,8 км/ч                       Давление в     гидравлической системе               16,5 Мпа 
 
 
